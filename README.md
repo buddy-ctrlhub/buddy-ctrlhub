@@ -4,14 +4,17 @@ Softwareentwickler aus Cham in der Oberpfalz. Ich baue Android-Apps und Werkzeug
 
 **Schwerpunkte:** Rust · Android · WebAssembly · mehrsprachige Websites (8 Sprachen, inkl. Arabisch/RTL) · Barrierefreiheit · Datenschutz
 
-## Ausgewählte Projekte
+## Projekte
 
-| Projekt | Was es ist |
-|---|---|
-| **Pia** | Digitale Person und Sekretärin in Rust: ruft an, spricht selbst und erledigt Termine, damit der Nutzer kein Wort sagen muss. [Website](https://pia-digital-person.surge.sh) · [Download](https://github.com/buddy-ctrlhub/pia-site) |
-| **DRIFT** | V1 · Lokale Schlaf-App für Android mit Smart-Wake, Aufnahme und Trends. Kein Konto, keine Cloud. [Website](https://getdrift.surge.sh) |
-| **O2HNE Pause** | V1 · Netzmonitor für o2 mit automatischem Weiterbuchen. [Website](https://ohhne-pause.surge.sh) |
-| **ALDIhne Stopp** | V1 · Automatisches kostenloses 1-GB-Nachbuchen für ALDI TALK. [Website](https://aldihne-stopp.surge.sh) |
+| Projekt | Stand | Website |
+|---|---|---|
+| **Pia und Paul** | v0 | [piaundpaul.surge.sh](https://piaundpaul.surge.sh) |
+| **Klangora** | v0 | [klangora.surge.sh](https://klangora.surge.sh) |
+| **Message Future Me** | Version 1 | [messagefutureme.xyz](https://messagefutureme.xyz) |
+| **DRIFT** | Version 1 | [getdrift.surge.sh](https://getdrift.surge.sh) |
+| **O2HNE Pause** | Version 1 | [ohhne-pause.surge.sh](https://ohhne-pause.surge.sh) |
+| **ALDIhne Stopp** | Version 1 | [aldihne-stopp.surge.sh](https://aldihne-stopp.surge.sh) |
+| **Portfolio** | Version 1 | [alaa-alali.surge.sh](https://alaa-alali.surge.sh) |
 
 ## Arbeitsweise
 
@@ -23,7 +26,7 @@ Softwareentwickler aus Cham in der Oberpfalz. Ich baue Android-Apps und Werkzeug
 ## Kontakt
 
 - Portfolio: [alaa-alali.surge.sh](https://alaa-alali.surge.sh)
-- E-Mail: alaa.alali@tutamail.com
+- E-Mail: a.alali.dev@gmail.com
 
 © Alaa Alali. Alle Rechte vorbehalten. Entwickelt und verantwortet von Alaa Alali.
 
